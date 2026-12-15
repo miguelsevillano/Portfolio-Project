@@ -10,7 +10,7 @@ import {
   viewportConfig,
 } from "@/lib/animations";
 import { projects } from "@/constants/projects";
-import { securityJourney } from "@/constants/tech-stack";
+import { appsecCapabilities } from "@/constants/tech-stack";
 import { GlassCard } from "@/components/shared/glass-card";
 import { TechBadge } from "@/components/shared/tech-badge";
 import { StatusIndicator } from "@/components/shared/status-indicator";
@@ -83,7 +83,7 @@ export function FeaturedProjects() {
             </motion.div>
           </div>
 
-          {/* Right: Security Journey */}
+          {/* Right: AppSec Standards */}
           <motion.div
             variants={fadeInRight}
             initial="hidden"
@@ -92,10 +92,14 @@ export function FeaturedProjects() {
           >
             <GlassCard className="p-6 h-fit sticky top-24">
               <h3 className="text-lg font-bold text-text-primary">
-                Security Journey
+                AppSec Standards
               </h3>
+              <p className="mt-1 text-xs text-text-muted">
+                Every engagement is delivered against real-world security
+                controls.
+              </p>
               <div className="mt-6 space-y-4">
-                {securityJourney.map((item) => (
+                {appsecCapabilities.map((item) => (
                   <div key={item.name} className="flex items-center gap-3">
                     <StatusIndicator status={item.status} />
                     <span className="text-sm text-text-secondary">

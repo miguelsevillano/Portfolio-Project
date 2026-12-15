@@ -121,7 +121,7 @@ export function ProjectDetail({ project }: ProjectDetailProps) {
 
         {/* Lessons Learned */}
         <motion.div variants={staggerItem}>
-          <SectionLabel>Lessons Learned</SectionLabel>
+          <SectionLabel>Business Impact & Mitigations</SectionLabel>
           <GlassCard className="mt-4 p-6">
             <ul className="space-y-2">
               {project.lessonsLearned.map((lesson) => (
@@ -139,7 +139,7 @@ export function ProjectDetail({ project }: ProjectDetailProps) {
 
         {/* Future Improvements */}
         <motion.div variants={staggerItem}>
-          <SectionLabel>Future Improvements</SectionLabel>
+          <SectionLabel>Hardening & Scalability Roadmap</SectionLabel>
           <GlassCard className="mt-4 p-6">
             <ul className="space-y-2">
               {project.futureImprovements.map((improvement) => (
@@ -152,6 +152,27 @@ export function ProjectDetail({ project }: ProjectDetailProps) {
                 </li>
               ))}
             </ul>
+          </GlassCard>
+        </motion.div>
+
+        {/* Closing CTA */}
+        <motion.div variants={staggerItem}>
+          <GlassCard className="flex flex-col items-start gap-4 p-6 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <h3 className="text-lg font-bold text-text-primary">
+                Need a similar outcome for your product?
+              </h3>
+              <p className="mt-1 text-sm text-text-secondary">
+                Let&apos;s scope a hardened build or security audit for your team.
+              </p>
+            </div>
+            <Link
+              href="/contact"
+              className="group inline-flex items-center gap-2 rounded-full bg-emerald px-6 py-3 text-sm font-semibold text-background transition-all hover:bg-emerald-hover"
+            >
+              Start a Project
+              <ExternalLink size={16} />
+            </Link>
           </GlassCard>
         </motion.div>
       </motion.div>

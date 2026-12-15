@@ -6,20 +6,17 @@ import { TerminalCard } from "@/components/shared/terminal-card";
 
 export function HeroTerminal() {
   const skills = [
+    "HTML5",
+    "CSS3",
     "JavaScript",
-    "React",
     "TypeScript",
+    "React",
+    "React Native",
+    "Next.js",
     "Tailwind CSS",
-    "Python",
-    "SQL",
-    "Docker",
     "Git",
-    "GitHub",
-    "AWS",
+    "OWASP Top 10",
     "Burp Suite",
-    "Nmap",
-    "Metasploit",
-    "OSINT",
   ];
 
   return (
@@ -64,23 +61,23 @@ export function HeroTerminal() {
 
           <div>
             <p className="text-emerald font-semibold">{"> role:"}</p>
-            <p className="text-text-primary pl-4">Frontend Engineer</p>
+            <p className="text-text-primary pl-4">Frontend & Mobile Engineer</p>
           </div>
 
           <div>
             <p className="text-emerald font-semibold">{"> focus:"}</p>
-            <p className="text-text-primary pl-4">Secure Web Development</p>
+            <p className="text-text-primary pl-4">Application Security & Hardening</p>
           </div>
 
           <div>
             <p className="text-emerald font-semibold">{"> location:"}</p>
-            <p className="text-text-primary pl-4">Lima, Peru</p>
+            <p className="text-text-primary pl-4">Lima, Peru (Remote Worldwide)</p>
           </div>
 
           <div>
-            <p className="text-emerald font-semibold">{"> learning:"}</p>
+            <p className="text-emerald font-semibold">{"> specialty:"}</p>
             <p className="text-text-primary pl-4">
-              Cybersecurity & Ethical Hacking
+              Offensive Security & AppSec Hardening
             </p>
           </div>
 
@@ -98,8 +95,8 @@ export function HeroTerminal() {
           <div>
             <p className="text-emerald font-semibold">{"> goal:"}</p>
             <p className="text-text-primary pl-4 leading-relaxed text-xs sm:text-sm">
-              Build secure digital products through software engineering and
-              application security.
+              Build and harden production web & mobile applications against
+              real-world threats.
             </p>
           </div>
 

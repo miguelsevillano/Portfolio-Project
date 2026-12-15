@@ -5,16 +5,16 @@ import { ProjectGrid } from "@/components/projects/project-grid";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Engineering case studies and professional projects by Miguel Sevillano. React, TypeScript, Node.js, and security-focused applications.",
+    "Engineering case studies by Miguel Sevillano — hardened web (React, Next.js, TypeScript), React Native mobile apps, and OWASP Top 10 security work.",
 };
 
 export default function ProjectsPage() {
   return (
     <>
       <PageHeader
-        label="Engineering Case Studies"
+        label="Case Studies"
         title="Projects"
-        description="A curated selection of engineering projects showcasing full-stack development, security practices, and technical problem-solving."
+        description="A curated selection of client-ready projects showcasing secure web and mobile delivery, OWASP Top 10 mitigation, and measurable business impact."
       />
       <ProjectGrid />
     </>

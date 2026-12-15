@@ -162,9 +162,9 @@ export function LabDetail({ lab }: LabDetailProps) {
           <motion.div variants={staggerItem}>
             <GlassCard className="border-amber-500/20 p-6">
               <p className="text-sm text-text-secondary">
-                🚧 This lab section is currently under development. Content will
-                be added as I progress through my cybersecurity learning
-                journey. Stay tuned!
+              🚧 This lab section is currently under development. New research
+                and vulnerability advisories are published as engagements are
+                completed. Stay tuned!
               </p>
             </GlassCard>
           </motion.div>

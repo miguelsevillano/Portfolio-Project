@@ -22,9 +22,9 @@ export function Footer() {
               </span>
             </Link>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-text-muted">
-              Frontend Engineer & Future Application Security Engineer. Building
-              secure, modern web applications with a focus on craftsmanship and
-              continuous learning.
+              Frontend & Mobile Engineer | Application Security Specialist.
+              Building hardened web and React Native applications for
+              high-stakes digital products.
             </p>
             <div className="mt-4 flex items-center gap-2 text-sm text-text-muted">
               <MapPin size={14} />

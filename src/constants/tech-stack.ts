@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import { Code2, ShieldCheck, Lock, TrendingUp } from "lucide-react";
+import { Code2, ShieldCheck, Smartphone, Search } from "lucide-react";
 
 export interface FeaturePillar {
   icon: LucideIcon;
@@ -10,38 +10,36 @@ export interface FeaturePillar {
 export const featurePillars: FeaturePillar[] = [
   {
     icon: Code2,
-    title: "Development",
+    title: "Web & SaaS Engineering",
     description:
-      "Building fast, responsive and accessible web applications with modern technologies.",
+      "Production-grade React, Next.js and TypeScript applications built for performance, scale and maintainability.",
+  },
+  {
+    icon: Smartphone,
+    title: "Mobile Engineering",
+    description:
+      "Cross-platform iOS & Android apps with React Native and Expo, with secure storage and biometric auth.",
   },
   {
     icon: ShieldCheck,
     title: "Secure by Design",
     description:
-      "Applying security best practices in every layer of the application from day one.",
+      "OWASP Top 10 controls, hardened authentication and session management embedded from the first commit.",
   },
   {
-    icon: Lock,
-    title: "Cybersecurity",
+    icon: Search,
+    title: "Offensive Verification",
     description:
-      "Learning, practicing and sharing knowledge about offensive security and pentesting.",
-  },
-  {
-    icon: TrendingUp,
-    title: "Always Improving",
-    description:
-      "Continuous learner with a growth mindset and passion for technology.",
+      "Dynamic analysis with Burp Suite to validate access controls, sessions and API traffic before release.",
   },
 ];
 
 export type TechCategory =
   | "language"
   | "frontend"
-  | "backend"
-  | "database"
+  | "mobile"
   | "devops"
-  | "security"
-  | "protocol";
+  | "security";
 
 export interface TechItem {
   name: string;
@@ -50,76 +48,60 @@ export interface TechItem {
 }
 
 export const technologies: TechItem[] = [
-  { name: "JavaScript", category: "language", icon: "js" },
-  { name: "TypeScript", category: "language", icon: "ts" },
-  { name: "Python", category: "language", icon: "python" },
   { name: "HTML5", category: "language", icon: "html" },
   { name: "CSS3", category: "language", icon: "css" },
-  { name: "SQL", category: "language", icon: "sql" },
+  { name: "JavaScript", category: "language", icon: "js" },
+  { name: "TypeScript", category: "language", icon: "ts" },
   { name: "React", category: "frontend", icon: "react" },
-  { name: "React Native", category: "frontend", icon: "react" },
   { name: "Next.js", category: "frontend", icon: "nextjs" },
   { name: "Tailwind CSS", category: "frontend", icon: "tailwind" },
-  { name: "Node.js", category: "backend", icon: "nodejs" },
-  { name: "Express", category: "backend", icon: "express" },
-  { name: "NestJS", category: "backend", icon: "nestjs" },
-  { name: "PostgreSQL", category: "database", icon: "postgresql" },
-  { name: "MongoDB", category: "database", icon: "mongodb" },
+  { name: "React Native", category: "mobile", icon: "react" },
   { name: "Git", category: "devops", icon: "git" },
-  { name: "Docker", category: "devops", icon: "docker" },
-  { name: "AWS", category: "devops", icon: "aws" },
-  { name: "OWASP", category: "security", icon: "owasp" },
+  { name: "OWASP Top 10", category: "security", icon: "owasp" },
   { name: "Burp Suite", category: "security", icon: "burp" },
-  { name: "Nmap", category: "security", icon: "nmap" },
-  { name: "Wireshark", category: "security", icon: "wireshark" },
-  { name: "Metasploit", category: "security", icon: "metasploit" },
 ];
 
-export type SecurityJourneyStatus = "active" | "learning" | "planned";
+export type AppSecCapabilityStatus = "active";
 
-export interface SecurityJourneyItem {
+export interface AppSecCapability {
   name: string;
-  status: SecurityJourneyStatus;
+  status: AppSecCapabilityStatus;
 }
 
-export const securityJourney: SecurityJourneyItem[] = [
-  { name: "React & JavaScript", status: "active" },
-  { name: "TypeScript", status: "active" },
-  { name: "React Native", status: "active" },
-  { name: "Node.js & Express", status: "learning" },
-  { name: "Docker", status: "learning" },
-  { name: "AWS (Cloud)", status: "learning" },
-  { name: "DevSecOps", status: "planned" },
-  { name: "eJPT Certification", status: "planned" },
-  { name: "PNPT Certification", status: "planned" },
-  { name: "Application Security Engineer", status: "planned" },
+export const appsecCapabilities: AppSecCapability[] = [
+  { name: "OWASP Top 10 Compliance", status: "active" },
+  { name: "XSS / CSRF / SQLi Mitigation", status: "active" },
+  { name: "Hardened Auth & Session Management", status: "active" },
+  { name: "Burp Suite Dynamic Analysis", status: "active" },
+  { name: "Encrypted Mobile Storage (Keychain / Keystore)", status: "active" },
+  { name: "Production-Grade TypeScript", status: "active" },
 ];
 
 export const heroTerminalData = {
   prompt: "miguel@portfolio:~$ whoami",
   entries: [
     { key: "name", value: "Miguel Sevillano" },
-    { key: "role", value: "Frontend Engineer" },
-    { key: "focus", value: "Secure Web Development" },
-    { key: "location", value: "Lima, Peru" },
-    { key: "learning", value: "Cybersecurity & Ethical Hacking" },
+    { key: "role", value: "Frontend & Mobile Engineer" },
+    { key: "focus", value: "Application Security & Hardening" },
+    { key: "location", value: "Lima, Peru (Remote Worldwide)" },
+    { key: "specialty", value: "Offensive Security & AppSec Hardening" },
   ],
   skills: [
-    "JavaScript, TypeScript, React, Next.js",
-    "Tailwind CSS, Node.js, Express, MongoDB",
-    "Git, Docker, OWASP, Secure Coding",
+    "HTML5, CSS3, JavaScript, TypeScript",
+    "React, React Native, Next.js, Tailwind CSS",
+    "Git, OWASP Top 10, Burp Suite",
   ],
   goals: [
-    "Build secure digital products",
-    "and help make the web a safer place.",
+    "Build and harden production web & mobile apps",
+    "against real-world threats.",
   ],
 };
 
 export const heroBadges = [
   "React",
+  "Next.js",
+  "React Native",
   "TypeScript",
-  "Tailwind CSS",
-  "Node.js",
-  "Git",
-  "OWASP",
+  "OWASP Top 10",
+  "Burp Suite",
 ];

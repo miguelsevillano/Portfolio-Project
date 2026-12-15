@@ -16,13 +16,13 @@ export const labs: Lab[] = [
     slug: "hack-the-box",
     title: "Hack The Box",
     description:
-      "Machine writeups, walkthroughs, and notes from Hack The Box challenges and labs.",
+      "Documented Hack The Box engagements covering enumeration, exploitation, and privilege escalation methodologies.",
     icon: "server",
     category: "Penetration Testing",
     status: "active",
     itemCount: 0,
     content:
-      "Detailed writeups of HTB machines covering enumeration, exploitation, and privilege escalation techniques. Each writeup documents the methodology, tools used, and lessons learned.",
+      "Detailed writeups of HTB machines covering enumeration, exploitation, and privilege escalation techniques. Each writeup documents the methodology, tools used, and key findings.",
     tools: ["Nmap", "Burp Suite", "Metasploit", "Gobuster", "LinPEAS"],
     resources: [
       "HTB Academy",
@@ -34,13 +34,13 @@ export const labs: Lab[] = [
     slug: "tryhackme",
     title: "TryHackMe",
     description:
-      "Learning path progress, room completions, and guided cybersecurity training notes.",
+      "Hands-on offensive security practice: completed rooms and applied methodology notes.",
     icon: "globe",
-    category: "Guided Learning",
+    category: "Hands-On Practice",
     status: "active",
     itemCount: 0,
     content:
-      "Progress tracking through TryHackMe learning paths including Pre-Security, Complete Beginner, and Offensive Pentesting. Notes and key takeaways from each room.",
+      "Applied offensive security practice through TryHackMe, including Offensive Pentesting and web application attack techniques. Methodologies and key takeaways from each engagement.",
     tools: ["TryHackMe Platform", "OpenVPN", "Kali Linux", "CyberChef"],
     resources: [
       "Pre-Security Path",
@@ -70,13 +70,13 @@ export const labs: Lab[] = [
     slug: "web-security",
     title: "Web Security",
     description:
-      "OWASP Top 10, web vulnerability research, and application security learning.",
+      "OWASP Top 10, web vulnerability research, and application security assessments.",
     icon: "shield",
     category: "Application Security",
     status: "active",
     itemCount: 0,
     content:
-      "In-depth study of web security vulnerabilities from the OWASP Top 10, including XSS, SQL Injection, CSRF, SSRF, and more. Practical labs and exercises.",
+      "In-depth research on web security vulnerabilities from the OWASP Top 10, including XSS, SQL Injection, CSRF, and SSRF. Documented testing methodologies and remediation guidance.",
     tools: ["Burp Suite", "OWASP ZAP", "SQLMap", "XSStrike", "Postman"],
     resources: ["OWASP Top 10", "PortSwigger Web Security Academy", "DVWA"],
   },

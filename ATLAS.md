@@ -3,32 +3,32 @@
 ---
 
 **Document Status:** Approved Source of Truth  
-**Last Updated:** July 2026  
+**Last Updated:** December 2026  
 **Authors:** Senior Engineering Team (Principal Architect, Senior UX Designer, Lead DevSecOps, QA Lead)
 
 ---
 
 ## 1. Project Vision
 
-Atlas is an Engineering Portfolio Platform.
+Atlas is a freelance consulting portfolio for Miguel Sevillano — Frontend & Mobile Engineer | Application Security Specialist.
 
-Rather than presenting projects as a traditional portfolio, Atlas presents engineering work as production-ready software, technical documentation, cybersecurity research, engineering case studies and continuous learning.
+Rather than presenting projects as a traditional résumé, Atlas positions consulting work as production-ready software, technical documentation, AppSec research, engineering case studies and measurable business impact.
 
-The platform represents the professional evolution of Miguel Sevillano from Frontend Engineering toward Full Stack Development and Application Security.
+The platform communicates how Miguel delivers hardened web (React, Next.js, TypeScript) and mobile (React Native) applications, plus application security audits based on OWASP Top 10 and Burp Suite testing.
 
-Every section should communicate software craftsmanship rather than self-promotion.
+Every section should communicate craftsmanship, security rigor and client outcomes rather than self-promotion.
 
 Atlas is built to demonstrate engineering thinking, secure development practices, maintainability and product quality.
 
 The platform has four primary goals:
 
-• Build production-quality software.
+• Convert visitors into qualified consulting clients.
 
-• Document engineering decisions.
+• Document engineering and security decisions.
 
-• Showcase real-world projects and cybersecurity labs.
+• Showcase real-world projects and AppSec research labs.
 
-• Demonstrate continuous technical growth through honest learning.
+• Communicate a clear, senior freelance service offering.
 
 ---
 
@@ -48,7 +48,7 @@ Atlas is NOT intended to become:
 
 • A dashboard overloaded with widgets
 
-Atlas intentionally focuses on software engineering, technical documentation, cybersecurity learning and engineering case studies.
+Atlas intentionally focuses on software engineering, technical documentation, application security research and engineering case studies.
 
 Any future feature should support these goals.
 
@@ -66,9 +66,9 @@ Every component should exist for a reason.
 
 Every animation should improve usability.
 
-Every project should teach something.
+Every project should deliver measurable client value.
 
-Every lab should document real learning.
+Every lab should document real research findings.
 
 Every line of code should be maintainable.
 
@@ -84,7 +84,7 @@ Build honestly.
 
 Security by default.
 
-Never stop learning.
+Client outcomes first.
 
 ---
 
@@ -108,7 +108,7 @@ Every engineering decision must follow these principles.
 
 • Build Honestly
 
-• Continuous Learning
+• Client Outcomes First
 
 • Less is More
 
@@ -233,10 +233,10 @@ Atlas organizes information hierarchically to maximize readability and discovery
 
 ```
 [Navigation System]
- ├── Home (Hero, Featured Projects, Current Learning, Tech Overview, Roadmap, Footer)
- ├── Resume (Summary, Experience, Education, Capabilities, Principles, Download Link)
- ├── Projects (Project Index Grid) ──> [Project Case Studies] (Overview, Architecture, Security, Lessons)
- ├── Labs (Cybersecurity Hub Index) ──> [Individual Labs] (Walkthroughs, Threat Logs, Tools, Writeups)
+ ├── Home (Hero, Feature Pillars, Services, Featured Projects, Tech Overview, Delivery Workflow, Footer)
+ ├── Services (Web & SaaS, Mobile Apps, AppSec Audit & Hardening) — anchored section on Home
+ ├── Projects (Project Index Grid) ──> [Project Case Studies] (Overview, Architecture, Security, Business Impact)
+ ├── Labs (AppSec Research Index) ──> [Individual Labs] (Walkthroughs, Threat Logs, Tools, Writeups)
  └── Contact (Contact Info, Availability Status, Secure Message Form)
 ```
 
@@ -250,8 +250,6 @@ The platform enforces a flat, logical routing structure with Next.js App Router:
 src/app/
  ├── layout.tsx                 # Root layout (Fonts, Meta, Header, Footer)
  ├── page.tsx                   # Homepage Component
- ├── resume/
- │    └── page.tsx              # Professional Resume Page
  ├── projects/
  │    ├── page.tsx              # Project Grid Page
  │    └── [slug]/
@@ -268,7 +266,7 @@ src/app/
 
 ## 8. Tech Stack
 
-- **Core Framework:** Next.js 15 (App Router, Server Components where possible for fast TTFB).
+- **Core Framework:** Next.js 16 (App Router, Server Components where possible for fast TTFB).
 - **UI Core:** React 19 (utilizing Server Actions, dynamic params hook/apis, and modern form state handling), TypeScript (Strict Mode).
 - **Styling:** Tailwind CSS v4 (utilizing global CSS custom properties in `globals.css` with pure CSS theme overrides inside `@theme inline`).
 - **Design Components:** Custom shadcn/ui headless Radix/Radix-compatible primitives.
@@ -327,8 +325,7 @@ src/
  │    ├── ui/                   # Unstyled headless shadcn/ui elements
  │    ├── layout/               # Header, Footer, MobileNav elements
  │    ├── shared/               # Reusable blocks (GlassCard, TerminalCard, TechBadge)
- │    ├── home/                 # Features specific to Homepage
- │    ├── resume/               # Components specific to Resume page
+ │    ├── home/                 # Homepage sections (Hero, Services, Delivery Workflow)
  │    ├── projects/             # Case study presentation components
  │    ├── labs/                 # Labs presentation and writeup blocks
  │    └── contact/              # Form and feedback controls
@@ -485,11 +482,9 @@ Content Components
 
 • Timeline
 
-• Roadmap
+• ServicesSection
 
-• ExperienceCard
-
-• SkillGroup
+• DeliveryWorkflow
 
 Forms
 
@@ -560,7 +555,7 @@ It continuously evolves with the project.
 ## 13. Coding Standards
 
 - **Strict Typing:** `any` type usage is forbidden. Explicit TypeScript definitions or interfaces are required for all structures. Every API signature must return typed dynamic responses.
-- **Next.js 15 Async Params Standard:** Dynamic route params (e.g., `params`, `searchParams`) must be explicitly awaited as Promises inside page components, metadata generators, and layouts, adhering to the Next.js 15 specifications:
+- **Next.js 16 Async Params Standard:** Dynamic route params (e.g., `params`, `searchParams`) must be explicitly awaited as Promises inside page components, metadata generators, and layouts, adhering to the Next.js 16 specifications:
   ```typescript
   export default async function Page({
     params,
@@ -615,7 +610,7 @@ The system targets WCAG 2.1 Level AA compliance:
 - **Unique Metadata:** Standardized use of Next.js `generateMetadata` for dynamic pages (e.g., case studies, lab walkthroughs) to supply search engines with high-quality titles and descriptions.
 - **Open Graph Support:** Root configurations must support Open Graph and Twitter Card tags to ensure platform links render cleanly on social systems.
 - **Crawl Accessibility:** Maintenance of auto-generated `sitemap.xml` and `robots.txt` paths inside the Next.js `src/app/` folder.
-- **Structured Data:** Implementation of JSON-LD scripts on individual case studies and resume sections to output structured schema information.
+- **Structured Data:** Implementation of JSON-LD scripts on individual case studies and the service offering to output structured schema information.
 
 ---
 
@@ -687,18 +682,13 @@ The workflow enforces quality at every step:
 
 ## 22. Current Engineering Profile
 
-The platform showcases the following engineering profile:
+The platform showcases the following consulting profile:
 
-- **Languages:** HTML5, CSS3, JavaScript, Python, SQL.
-- **Protocols:** HTTP, HTTPS, REST APIs, JSON.
-- **Frontend Technologies:** React, React Native, Tailwind CSS.
-- **Backend Technologies (Active Learning):** Node.js, NestJS.
-- **Database Systems:** PostgreSQL, MongoDB.
-- **Tools & Environment:** Git, GitHub, Docker, VS Code.
-- **Cloud Architecture:** AWS Foundations.
-- **Security Toolkit:** Burp Suite, Nmap, Metasploit Framework.
-- **OSINT Capability:** Information Gathering, Web Enumeration, Technology Fingerprinting, Open Source Intelligence.
-- **Cybersecurity Frameworks:** ISO 27001, NIST, Risk Management, Cloud Security, Ethical Hacking, Web Security, OWASP, Application Security Learning.
+- **Positioning:** Frontend & Mobile Engineer | Application Security Specialist.
+- **Languages:** HTML5, CSS3, JavaScript, TypeScript.
+- **Frontend & Mobile:** React, React Native, Next.js, Tailwind CSS.
+- **Security & Tooling:** OWASP Top 10, Burp Suite, Git.
+- **Core Services:** Web & SaaS development, cross-platform mobile apps, and AppSec audit & hardening.
 
 ---
 
@@ -756,13 +746,22 @@ Major upgrades require compatibility verification before adoption.
 
 ---
 
-## 24. Learning Roadmap
+## 24. Services & Delivery Workflow
 
-My ongoing technical study path guides the creation of labs, projects, and platform assets:
+The platform's commercial offering is structured around three services and a four-phase delivery process.
 
-1.  **Phase A (Active Focus):** Advanced full-stack integration utilizing NestJS, Node.js API optimization, and PostgreSQL relational schemas.
-2.  **Phase B (Next Step):** Transition into penetration testing methodologies, studying for the eJPT (INE Junior Penetration Tester) and PNPT (TCM Security) frameworks.
-3.  **Phase C (Target Role):** Application Security Engineering role. Applying secure SDLC, threat modeling, code audits, and vulnerability mitigation protocols in enterprise settings.
+### Services
+
+1.  **Web & SaaS Development:** Production-grade React, Next.js and TypeScript applications with Tailwind CSS design systems.
+2.  **Cross-Platform Mobile Apps:** React Native & Expo applications with biometric authentication and encrypted on-device storage.
+3.  **AppSec Audit & Hardening:** OWASP Top 10 assessments, Burp Suite dynamic testing, and remediation of XSS, CSRF and SQLi.
+
+### Delivery Workflow
+
+1.  **Discovery & Threat Modeling:** Business goals, attack surface and threat model defined before implementation.
+2.  **Agile Development:** Iterative delivery in React, Next.js or React Native with secure coding from the first commit.
+3.  **Security Verification:** Burp Suite traffic inspection, access control and session validation against OWASP Top 10.
+4.  **Deployment & Handoff:** Hardened configuration, technical documentation, knowledge transfer and post-launch support.
 
 ---
 

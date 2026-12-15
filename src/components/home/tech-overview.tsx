@@ -40,28 +40,16 @@ export function TechOverview() {
 /** Minimal colored dot as tech icon placeholder */
 function TechIcon({ name }: { name: string }) {
   const colorMap: Record<string, string> = {
-    js: "bg-yellow-400",
-    ts: "bg-blue-500",
-    python: "bg-green-400",
     html: "bg-orange-500",
     css: "bg-blue-400",
-    sql: "bg-cyan-400",
+    js: "bg-yellow-400",
+    ts: "bg-blue-500",
     react: "bg-cyan-400",
     nextjs: "bg-white",
     tailwind: "bg-teal-400",
-    nodejs: "bg-green-500",
-    express: "bg-gray-400",
-    nestjs: "bg-red-500",
-    postgresql: "bg-blue-600",
-    mongodb: "bg-green-500",
     git: "bg-orange-600",
-    docker: "bg-blue-500",
-    aws: "bg-amber-500",
     owasp: "bg-emerald",
     burp: "bg-orange-500",
-    nmap: "bg-purple-400",
-    wireshark: "bg-blue-400",
-    metasploit: "bg-blue-500",
   };
 
   return (

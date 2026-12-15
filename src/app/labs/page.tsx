@@ -5,16 +5,16 @@ import { LabsGrid } from "@/components/labs/labs-grid";
 export const metadata: Metadata = {
   title: "Labs",
   description:
-    "Cybersecurity learning hub — Hack The Box, TryHackMe, OSINT, Web Security, Writeups, and Secure Coding resources.",
+    "AppSec research & methodologies — OWASP Top 10, Burp Suite, penetration testing writeups, OSINT and secure coding references.",
 };
 
 export default function LabsPage() {
   return (
     <>
       <PageHeader
-        label="Cybersecurity Learning Hub"
+        label="AppSec Research & Methodologies"
         title="Labs"
-        description="A structured approach to cybersecurity learning through hands-on labs, writeups, and research. Learning by doing."
+        description="Offensive security research, vulnerability writeups and hardening methodologies applied to real-world web and mobile applications."
       />
       <LabsGrid />
     </>

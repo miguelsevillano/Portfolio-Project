@@ -1,19 +1,19 @@
 import { Hero } from "@/components/home/hero";
 import { FeaturePillars } from "@/components/home/feature-pillars";
+import { ServicesSection } from "@/components/home/services-section";
 import { FeaturedProjects } from "@/components/home/featured-projects";
-import { CurrentLearning } from "@/components/home/current-learning";
 import { TechOverview } from "@/components/home/tech-overview";
-import { EngineeringRoadmap } from "@/components/home/engineering-roadmap";
+import { DeliveryWorkflow } from "@/components/home/delivery-workflow";
 
 export default function HomePage() {
   return (
     <>
       <Hero />
       <FeaturePillars />
+      <ServicesSection />
       <FeaturedProjects />
-      <CurrentLearning />
       <TechOverview />
-      <EngineeringRoadmap />
+      <DeliveryWorkflow />
     </>
   );
 }

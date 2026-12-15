@@ -9,7 +9,7 @@ import { ContactForm } from "@/components/contact/contact-form";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with Miguel Sevillano — open for opportunities in frontend development and application security.",
+    "Hire Miguel Sevillano for web & mobile development (React, Next.js, React Native) and application security audits (OWASP Top 10, Burp Suite).",
 };
 
 const contactInfo = [
@@ -45,7 +45,7 @@ export default function ContactPage() {
       <PageHeader
         label="Get In Touch"
         title="Contact"
-        description="I'm open to new opportunities and conversations about software engineering, cybersecurity, and technology."
+        description="Let's discuss your project — secure web and mobile development, or an application security audit. I'll respond within one business day."
       />
 
       <div className="section-container pb-20">

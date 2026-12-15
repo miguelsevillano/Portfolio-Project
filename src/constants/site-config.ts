@@ -1,18 +1,19 @@
 export const siteConfig = {
   name: "Miguel Sevillano",
-  title: "Atlas | Miguel Sevillano — Software Engineer & Security Researcher",
+  title:
+    "Miguel Sevillano — Frontend & Mobile Engineer | Application Security Specialist",
   description:
-    "Engineering platform showcasing software development, cybersecurity learning, and technical growth. Built by Miguel Sevillano — Frontend Engineer & Future Application Security Engineer.",
+    "Senior freelance consultant building hardened web (React, Next.js, TypeScript) and mobile (React Native) applications, with specialist AppSec audits based on OWASP Top 10 and Burp Suite testing.",
   url: "https://atlas.miguelsevillano.dev",
   author: "Miguel Sevillano",
-  role: "Frontend Engineer",
-  focus: "Secure Web Development",
+  role: "Frontend & Mobile Engineer",
+  focus: "Application Security & Hardening",
   location: "Lima, Peru",
   email: "miguel.sevillanoa@gmail.com",
   links: {
-    github: "https://github.com/satoru0362",
+    github: "https://github.com/miguelsevillano",
     linkedin: "https://www.linkedin.com/in/miguel-sevillano/",
   },
-  learning: "Cybersecurity & Ethical Hacking",
-  availability: "Open to opportunities",
+  specialty: "Offensive Security & Hardening",
+  availability: "Available for Consulting",
 } as const;

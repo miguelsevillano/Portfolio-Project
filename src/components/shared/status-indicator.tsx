@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 
 interface StatusIndicatorProps {
-  status: "active" | "learning" | "planned";
+  status: "active" | "planned";
   className?: string;
   showLabel?: boolean;
 }
@@ -10,10 +10,6 @@ const statusConfig = {
   active: {
     dotClass: "bg-emerald",
     label: "Active",
-  },
-  learning: {
-    dotClass: "border-2 border-amber-400 bg-transparent",
-    label: "Learning",
   },
   planned: {
     dotClass: "border-2 border-text-muted bg-transparent",

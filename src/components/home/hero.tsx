@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Download } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import {
   fadeInRight,
@@ -46,7 +46,7 @@ export function Hero() {
               variants={staggerItem}
               className="text-sm font-semibold uppercase tracking-wider text-emerald"
             >
-              Welcome 👋
+              Available for Freelance & AppSec Consulting
             </motion.p>
 
             {/* Heading */}
@@ -63,7 +63,7 @@ export function Hero() {
               variants={staggerItem}
               className="mt-4 text-lg font-semibold text-text-secondary sm:text-xl"
             >
-              Frontend Engineer & Future Application Security Engineer
+              Frontend & Mobile Engineer | Application Security Specialist
             </motion.p>
 
             {/* Description */}
@@ -71,8 +71,9 @@ export function Hero() {
               variants={staggerItem}
               className="mt-4 max-w-lg text-base leading-relaxed text-text-muted"
             >
-              I build modern, user-centered web applications with a strong focus
-              on security, performance and scalable architecture.
+              I build hardened web and mobile applications — React, Next.js and
+              React Native — with OWASP Top 10 controls, Burp Suite testing and
+              robust authentication baked in from day one.
             </motion.p>
 
             {/* CTAs */}
@@ -81,21 +82,21 @@ export function Hero() {
               className="mt-8 flex flex-col gap-3 sm:flex-row"
             >
               <Link
-                href="/projects"
+                href="/contact"
                 className="group inline-flex items-center justify-center gap-2 rounded-full bg-emerald px-7 py-3.5 text-sm font-semibold text-background transition-all hover:bg-emerald-hover hover:shadow-lg hover:shadow-emerald/20"
               >
-                View My Projects
+                Start a Project
                 <ArrowRight
                   size={16}
                   className="transition-transform group-hover:translate-x-0.5"
                 />
               </Link>
               <Link
-                href="/resume"
+                href="/projects"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-border-subtle bg-surface/50 px-7 py-3.5 text-sm font-semibold text-text-primary transition-all hover:border-border-hover hover:bg-surface-hover"
               >
-                Download CV
-                <Download size={16} />
+                View My Projects
+                <ArrowRight size={16} />
               </Link>
             </motion.div>
 
